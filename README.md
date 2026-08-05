@@ -15,10 +15,10 @@ Power-control and embedded firmware engineer focused on **TI C2000 multicore sys
 ### [Mini_PSU_Core](https://github.com/linwuyen/Mini_PSU_Core)
 Public digital-power firmware prototype with a vertical reference for PWM-period intent, synchronous ADC sampling, ISR control, duty update, and latched fault handling. Host logic is reproducible; physical board evidence is reported separately and never implied.
 
-### [ASR5K-Lite](https://github.com/linwuyen/ASR5K-Lite)
+### [C2000-Multicore-Power-Reference](https://github.com/linwuyen/C2000-Multicore-Power-Reference)
 Public-safe F2838x multicore workspace and CPU1 → CPU2 ownership reference covering sequence, checksum, stale-frame rejection, applied-state ownership, and safe-zero behavior.
 
-- [Sanitized multicore power-firmware recovery case study](https://github.com/linwuyen/ASR5K-Lite/blob/main/docs/case-studies/multicore-power-firmware-recovery.md)
+- [Sanitized multicore power-firmware recovery case study](https://github.com/linwuyen/C2000-Multicore-Power-Reference/blob/main/docs/case-studies/multicore-power-firmware-recovery.md)
 
 ### [Circuit-Simulation](https://github.com/linwuyen/Circuit-Simulation)
 Interactive circuit, firmware, and power-electronics learning system built around **predict → test → observe → explain → transfer**, with stable IDs, model assumptions, failure boundaries, unit/invariant tests, and browser validation.
