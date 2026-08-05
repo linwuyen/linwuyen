@@ -1,0 +1,58 @@
+# Hi, I’m Lin 👋
+
+Power-control and embedded firmware engineer focused on **TI C2000 multicore systems, real-time control, digital power, communication interfaces, and evidence-driven verification**.
+
+## Engineering focus
+
+- C2000 F2838x / F2837x / F28004x firmware
+- ePWM, ADC, CMPSS, Trip Zone, DMA, CLA, IPC, SPI, I2C, UART, CAN
+- PFC, LLC, PSFB, Buck/Boost, CC/CV control, protection and safe startup/shutdown
+- exact-commit host/build/artifact/flash/board evidence
+- public-safe engineering documentation and reproducible tests
+
+## Featured work
+
+### [Mini_PSU_Core](https://github.com/linwuyen/Mini_PSU_Core)
+Public digital-power firmware prototype with a vertical reference for PWM-period intent, synchronous ADC sampling, ISR control, duty update, and latched fault handling. Host logic is reproducible; physical board evidence is reported separately and never implied.
+
+### [ASR5K-Lite](https://github.com/linwuyen/ASR5K-Lite)
+Public-safe F2838x multicore workspace and CPU1 → CPU2 ownership reference covering sequence, checksum, stale-frame rejection, applied-state ownership, and safe-zero behavior.
+
+- [Sanitized multicore power-firmware recovery case study](https://github.com/linwuyen/ASR5K-Lite/blob/main/docs/case-studies/multicore-power-firmware-recovery.md)
+
+### [Circuit-Simulation](https://github.com/linwuyen/Circuit-Simulation)
+Interactive circuit, firmware, and power-electronics learning system built around **predict → test → observe → explain → transfer**, with stable IDs, model assumptions, failure boundaries, unit/invariant tests, and browser validation.
+
+### [poker-coach-pro](https://github.com/linwuyen/poker-coach-pro)
+A React/TypeScript training product demonstrating scenario validation, offline/online analysis, spaced review, analytics, PWA delivery, and production build discipline.
+
+## How I work
+
+```text
+Known facts
+    ↓
+Explicit assumptions
+    ↓
+Smallest discriminating test
+    ↓
+Exact source and artifact identity
+    ↓
+Measured PASS / FAIL / BLOCKED
+    ↓
+Reusable engineering asset
+```
+
+I separate source authority, design intent, operational state, and retained measurement evidence. I do not inherit build or board results across firmware commits.
+
+## Confidentiality boundary
+
+Formal product firmware and internal project governance remain in separate private systems. Public repositories contain only sanitized, non-confidential examples and case studies; they are not production sources of truth.
+
+## Current direction
+
+Building deeper public evidence for:
+
+- C2000 PWM → ADC → ISR → protection timing
+- multicore command/applied-state coherence
+- digital control and safe power sequencing
+- repeatable host, build, flash, and bench verification
