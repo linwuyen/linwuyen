@@ -20,9 +20,6 @@ Public-safe F2838x multicore workspace and CPU1 → CPU2 ownership reference cov
 
 - [Sanitized multicore power-firmware recovery case study](https://github.com/linwuyen/C2000-Multicore-Power-Reference/blob/main/docs/case-studies/multicore-power-firmware-recovery.md)
 
-### [Circuit-Simulation](https://github.com/linwuyen/Circuit-Simulation)
-Interactive circuit, firmware, and power-electronics learning system built around **predict → test → observe → explain → transfer**, with stable IDs, model assumptions, failure boundaries, unit/invariant tests, and browser validation.
-
 ### [poker-coach-pro](https://github.com/linwuyen/poker-coach-pro)
 A React/TypeScript training product demonstrating scenario validation, offline/online analysis, spaced review, analytics, PWA delivery, and production build discipline.
 
